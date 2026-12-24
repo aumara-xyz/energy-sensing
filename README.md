@@ -1,5 +1,7 @@
 # Energy Sensing
 
+**[Current integrated manuscript (24 December 2026)](https://github.com/aumara-xyz/energy-sensing/blob/375ffd6b05cec6207017a539d39582e2cd5acdcf/ENERGY-SENSING.md)** · The chronic-disease framework, clinical evidence, peptide worked example, and measurement mathematics in one paper. The V3 material below is the historical priority package.
+
 This repository preserves a timestamped public research package for the Energy Sensing program centered on **bioenergetic control-state failure in chronic disease**.
 
 ## Status
@@ -58,7 +60,7 @@ The strongest version of the claim is not that one drug treats everything. It is
 
 ## How To Cite
 
-Use `CITATION.cff` in this repository. If a DOI is added later through Zenodo, prefer the DOI-backed release citation.
+For the integrated manuscript, cite Peter Viviani (2026), *Energy Sensing: From Bioenergetic Control-State Failure to the Next Measurement*, using the pinned link above. Use `CITATION.cff` for the historical V3 priority package. If a DOI is added later through Zenodo, prefer the DOI-backed release citation.
 
 ## Contact
 
